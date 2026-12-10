@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-002810-9592-LuSunZhangBetaInvertibleS3Obstruction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $N$ be a positive integer divisible by $3$, put $R=\\mathbb{Z}/N\\mathbb{Z}$, and let $A=R^2$. In the symmetry topological field theory (SymTFT) of $A$, the anyon labels are pairs $(a,\\widehat a)\\in A\\oplus\\widehat A$. Identify the character group $\\widehat A$ with $R^2$ via the dot product. In these coordinates the quadratic form is $Q(a,\\widehat a)=a_1\\widehat a_1+a_2\\widehat a_2$.\n\nProve that no group homomorphism $\\rho\\colon S_3\\to\\mathrm{GL}_4(R)$ satisfies both conditions below.\n\n- For every $g\\in S_3$ and $v\\in A\\oplus\\widehat A$, $Q(\\rho(g)v)=Q(v)$.\n- For every $g\\in S_3$ with $g\\ne 1$, the upper-right $2\\times 2$ block $\\beta(\\rho(g))$ is invertible over $R$.",
+          "title": "Lu–Sun–Zhang’s conjecture on β-invertible S₃ symmetry when 3 divides N",
+          "value": "The conjecture gives an arithmetic obstruction to the $S_3$ anyon symmetry needed to construct $S_3$-ality defects in the $\\mathbb{Z}_N\\times\\mathbb{Z}_N$ SymTFT."
+        },
+        "zh": {
+          "statement": "设 $N$ 是 3 的正整数倍，记 $R=\\mathbb{Z}/N\\mathbb{Z}$，$A=R^2$。在 $A$ 的对称性拓扑场论（SymTFT）中，任意子由 $(a,\\widehat a)\\in A\\oplus\\widehat A$ 标记。通过点积将特征标群 $\\widehat A$ 与 $R^2$ 等同。此时二次型为 $Q(a,\\widehat a)=a_1\\widehat a_1+a_2\\widehat a_2$。\n\n证明不存在同时满足下列条件的群同态 $\\rho\\colon S_3\\to\\mathrm{GL}_4(R)$。\n\n- 对所有 $g\\in S_3$ 和 $v\\in A\\oplus\\widehat A$，有 $Q(\\rho(g)v)=Q(v)$。\n- 对每个 $g\\in S_3$ 且 $g\\ne 1$，$\\rho(g)$ 的右上 $2\\times 2$ 块 $\\beta(\\rho(g))$ 在 $R$ 上可逆。",
+          "title": "Lu、Sun 与 Zhang 关于 3 整除 N 时不存在 β 可逆 S₃ 对称性的猜想",
+          "value": "该猜想给出了一个算术障碍，限制 $\\mathbb{Z}_N\\times\\mathbb{Z}_N$ 的 SymTFT 何时具备构造 $S_3$-ality 缺陷所需的 $S_3$ 任意子对称性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Da-Chuan Lu",
+          "Zhengdi Sun",
+          "Zipei Zhang"
+        ],
+        "locator": "arXiv:2406.12151v3, §1.1, Example III, p. 12, first paragraph. Restated in §5, p. 61, first paragraph. See §5.1, pp. 62–63, for the prime-power reduction and Table 3.",
+        "path": "README.md",
+        "prior_credit": "Lu, Sun and Zhang prove the even-modulus obstruction in §5.1 and give numerical evidence for multiples of three in Table 3. The TrureTuring contributors prove the full quadratic-form obstruction for every modulus divisible by three in the cited Lean declaration.",
+        "revision": "f9715672acc0db109e4d51110460921f2f09e487",
+        "sha256": "c7086e1df18ef8e9a980493bfdad9132fea9b0ab074336f151c1b28f7fa103f6"
+      },
+      "state": "preparing",
+      "target_digest": "3b341dc8514e9ea31d121d0f452b38f81c8e1c2aacf1442700e3bf366bd6a425"
+    }
+  }
 }
