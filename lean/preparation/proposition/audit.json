@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "N = 3 is included and is the least admissible value. The domain includes all positive even multiples of 3.",
+      "clause": "modulus-domain",
+      "conclusion": "Every such modulus has the same nonexistence conclusion for A equal to a pair of cyclic groups of order N.",
+      "definitions": "ZMod N represents the ring of integers modulo N and each copy of Fin 2 indexes two ring coordinates.",
+      "dependencies": "The source domain follows from the finite Abelian group in Example III and the quantifier about multiples of 3.",
+      "hypotheses": "The hypotheses require positive N and divisibility by 3, exactly the moduli of finite groups in the conjecture.",
+      "nonvacuity": "N = 3, N = 9 and N = 27 satisfy both hypotheses, as do positive multiples of 3 outside Table 3.",
+      "quantifiers": "The result is universal in the modulus. Both implications are inside the binder for natural N.",
+      "scope_and_credit": "Example III and the opening of §5 by Lu, Sun and Zhang fix this domain. Their even-modulus result supplies partial coverage.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The labels include the zero pair, all pure magnetic labels and all pure electric labels at each admissible modulus.",
+      "clause": "anyon-coordinates",
+      "conclusion": "Vectors indexed by the sum of two copies of Fin 2 represent exactly the four coordinates of an anyon.",
+      "definitions": "A is the left summand. A character indexed by â on the right sends a to exp(2πi(a·â)/N).",
+      "dependencies": "Equation (2.27) uses A then Â for the block order. Equations (3.3)–(3.4) give the corresponding magnetic then electric coordinates.",
+      "hypotheses": "The positive finite modulus makes this pairing identify the full character group of A with two ring coordinates.",
+      "nonvacuity": "For N = 3 every assignment of four residues is a valid vector and the character pairing is nondegenerate.",
+      "quantifiers": "A vector variable covers every pair of magnetic and electric coordinates, independently of the group element.",
+      "scope_and_credit": "These are the anyon labels of the untwisted SymTFT in §2.4 and the coordinate conventions of §3.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The chosen form works for even moduli because it uses the dot product directly in the residue ring.",
+      "clause": "quadratic-form",
+      "conclusion": "Equality of Q values is equivalent to equality of self-statistics. Polarization gives the mutual braiding phase.",
+      "definitions": "The Lean index pairs 0 with 0 and 1 with 1 across the summands, corresponding to the text indices 1 and 2.",
+      "dependencies": "Equations (3.5)–(3.6) give θ and K. The exponent πi vᵀKv/N equals 2πi(a·â)/N on integer lifts.",
+      "hypotheses": "The dot product uses multiplication and addition in ZMod N. The self-statistics phase has exponent 2πiQ/N.",
+      "nonvacuity": "Q vanishes on a pure magnetic or electric vector and takes value 1 when one matching magnetic and electric pair equals 1.",
+      "quantifiers": "For each N the form is a function on all four-coordinate vectors, with two coordinate products containing matching indices.",
+      "scope_and_credit": "The quadratic form records the topological spin data specified by the paper, with braiding recovered from its polarization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Since N is at least three, the identity matrix has zero β block and its determinant fails to be a unit.",
+      "clause": "nonexistence",
+      "conclusion": "The outer negation asserts that no such homomorphism exists. An eligible homomorphism has image an S₃ subgroup and every eligible subgroup gives such a map.",
+      "definitions": "Equiv.Perm (Fin 3) gives S₃ and GL on the four indices is the group of invertible matrices over ZMod N.",
+      "dependencies": "The subgroup formulation in §5 agrees with Lean because a nonidentity kernel element would have identity image and a zero upper-right block.",
+      "hypotheses": "The existential requires the conjunction of preserving Q and invertibility of the upper-right block at all nonidentity elements.",
+      "nonvacuity": "The identity-image homomorphism is a map of the quantified type. Every nonidentity element in its kernel violates the β condition, which enforces a faithful image.",
+      "quantifiers": "For each admissible N, the existential ranges over all group homomorphisms from the permutations of three letters.",
+      "scope_and_credit": "Lu, Sun and Zhang conjecture this obstruction on multiples of three on p. 12 and p. 61. The fixed TrureTuring result proves the same direction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality holds automatically for the identity group element and the zero vector, and is imposed for every other pair.",
+      "clause": "preservation",
+      "conclusion": "The equality at every pair of arguments expresses that the entire image preserves Q and therefore preserves spin and braiding.",
+      "definitions": "The coercion from GL to a matrix gives the action on column vectors through matrix-vector multiplication.",
+      "dependencies": "The preservation requirement uses §2.4 together with the phase and matrix in (3.5)–(3.6), including the spin condition.",
+      "hypotheses": "The action is by a group homomorphism into invertible R-matrices and the equality compares values in the same ring.",
+      "nonvacuity": "The condition admits the trivial homomorphism by itself. The β condition imposes constraints on its nonidentity domain elements.",
+      "quantifiers": "The preservation condition quantifies universally over the six permutations and independently over every vector.",
+      "scope_and_credit": "The source discusses anyon permutation symmetries preserving self-statistics and mutual braiding. Lean captures these on anyon labels.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At g = 1 the right upper block of the identity matrix is zero. The implication excludes this element from the unit test.",
+      "clause": "block-invertibility",
+      "conclusion": "The β condition is conjoined with Q preservation and every proposed homomorphism satisfying both is ruled out.",
+      "definitions": "Matrix.toBlocks₁₂ takes the rows from the first summand and columns from the second. It maps electric coordinates to magnetic coordinates.",
+      "dependencies": "Equation (2.27) defines the β block. The paragraph following (2.31) requires β-invertibility at every nontrivial element.",
+      "hypotheses": "A square matrix over the commutative ring ZMod N is invertible exactly when its determinant is a unit.",
+      "nonvacuity": "Both transpositions and three-cycles occur in the domain of the test, so the condition reaches every element in the conjecture.",
+      "quantifiers": "The β condition is imposed for each of the five nonidentity elements of S₃, including products of its generators.",
+      "scope_and_credit": "Section 5.1 applies the condition to the bulk S₃ subgroup and illustrates the determinant-unit criterion in (5.9).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a composite modulus, a nonzero determinant can fail the unit test. For example, the residue 3 in Z/9Z is nonzero and a nonunit.",
+      "clause": "block-assumptions",
+      "conclusion": "The assumptions restate the precise modulus and invertibility tests within the single nonexistence proposition.",
+      "definitions": "The upper-right map has domain Â, the second summand, and codomain A, the first summand.",
+      "dependencies": "The determinant unit condition uses the adjugate criterion over a commutative ring, as reflected in the source discussion after (5.9).",
+      "hypotheses": "The determinant must be a unit over the whole residue ring. This is equivalent to coprimality of an integer representative with N.",
+      "nonvacuity": "N = 9 is an admissible composite modulus. Its residue ring has units such as 1 and nonunits such as 3.",
+      "quantifiers": "The assumption on N is universal for the obstruction, and the unit test covers each nonidentity element of any proposed action.",
+      "scope_and_credit": "The original definition is in §2.4. The Lean assumption records the same block criterion for the multiple-of-three conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8329b6aeda1a341f5a1a1120bc77e0b4fec2fa86930f8849b7ecd4180ecdc284",
+  "repository": "lean4human/L4H-20261210-002810-9592-LuSunZhangBetaInvertibleS3Obstruction",
+  "reviewer_operation": "site-review-GKV2Vphx8X8hJIVKT4pG8hE74j4ITKop4epnLQa4hBk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Example III and §5 both state the multiple-of-three conjecture. Equations (2.27), (3.3)–(3.6) and the paragraph after (2.31) specify the labels, form and β test. Every hypothesis and the outer nonexistence claim are anchored in the frozen README and Target. The β test guarantees injectivity, which recovers the source S₃ subgroup. Table 3 gives numerical instances and §5.1 proves the separate even-modulus case. The cyclic order-three classification and the categorical consequences have their own scope.",
+  "source_digest": "c7086e1df18ef8e9a980493bfdad9132fea9b0ab074336f151c1b28f7fa103f6",
+  "target_id": "proposition"
+}

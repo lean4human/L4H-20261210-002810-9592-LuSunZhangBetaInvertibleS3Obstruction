@@ -24,6 +24,30 @@
           "value": "该猜想给出了一个算术障碍，限制 $\\mathbb{Z}_N\\times\\mathbb{Z}_N$ 的 SymTFT 何时具备构造 $S_3$-ality 缺陷所需的 $S_3$ 任意子对称性。"
         }
       },
+      "review": {
+        "boundary_cases": "The smallest admissible modulus is three. The formulation includes composite and even multiples of three. The identity group element is exempt from the block test.",
+        "correspondence": {
+          "conclusion": "For every admissible N there is no group homomorphism from S₃ to the invertible four-by-four matrices over Z/NZ satisfying both conditions.",
+          "correspondence": "The β test rules out every nonidentity kernel element, so the homomorphism formulation and the source subgroup formulation are equivalent. Q represents the spin exponent and its polarization represents braiding.",
+          "definitions": "The two copies of (Z/NZ)² are A and its character group Â in that order. The dot product determines the spin, and β is the upper-right block mapping Â to A.",
+          "hypotheses": "Each modulus is positive and divisible by three. The proposed group homomorphism preserves Q on every vector and has unit β determinant at every nonidentity element.",
+          "reviewer": "site-review-GKV2Vphx8X8hJIVKT4pG8hE74j4ITKop4epnLQa4hBk",
+          "scope": "The target is the bulk anyon symmetry obstruction for multiples of three. The paper gives the separate analytic even-modulus result and states a consequence for S₃-ality defects.",
+          "source_statement": "arXiv:2406.12151v3, §1.1 Example III, p. 12 and §5, p. 61 conjecture that there is no β-invertible S₃ subgroup of the bulk anyon symmetry group for positive N divisible by three."
+        },
+        "dependencies": "The target imports Mathlib for residue rings, matrix actions, general linear groups and units. Its correspondence uses the character pairing, the spin and braiding phases, and the commutative-ring determinant criterion.",
+        "domains": "The parameter is a positive natural modulus. The domain group is Equiv.Perm (Fin 3). The anyon coordinates form the direct sum of two free rank-two modules over ZMod N.",
+        "evidence": {
+          "audit_sha256": "aa4e02c096190d0c67e6e74fd8f76ef3b1c2eda5548fadf83751ca8b7f7fce39",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8329b6aeda1a341f5a1a1120bc77e0b4fec2fa86930f8849b7ecd4180ecdc284"
+        },
+        "nonvacuity": "The modulus hypotheses hold at three, nine and twenty-seven, and the domain includes every larger positive multiple of three. The β test constrains all five nonidentity permutations.",
+        "preparer": "site-publication-f9715672acc0db109e4d51110460921f2f09e487",
+        "reviewer": "site-review-GKV2Vphx8X8hJIVKT4pG8hE74j4ITKop4epnLQa4hBk",
+        "source_sha256": "c7086e1df18ef8e9a980493bfdad9132fea9b0ab074336f151c1b28f7fa103f6",
+        "target_digest": "3b341dc8514e9ea31d121d0f452b38f81c8e1c2aacf1442700e3bf366bd6a425"
+      },
       "source": {
         "authors": [
           "Da-Chuan Lu",
@@ -36,7 +60,7 @@
         "revision": "f9715672acc0db109e4d51110460921f2f09e487",
         "sha256": "c7086e1df18ef8e9a980493bfdad9132fea9b0ab074336f151c1b28f7fa103f6"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3b341dc8514e9ea31d121d0f452b38f81c8e1c2aacf1442700e3bf366bd6a425"
     }
   }
